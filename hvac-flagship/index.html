@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ordway Heating & Air: furnace and AC repair in Omaha</title>
+<meta name="description" content="Furnace and air conditioning repair in Omaha. Check a symptom, see the likely cause and a sample price, then book an $89 repair visit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ordway Heating & Air: furnace and AC repair in Omaha">
+<meta property="og:description" content="Furnace and air conditioning repair in Omaha. Check a symptom, see the likely cause and a sample price, then book an $89 repair visit.">
+<meta property="og:image" content="https://adityac17.github.io/renatus-samples/hvac-flagship/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#e8e8e3">
+<!--  -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/system.css">
+<link rel="stylesheet" href="../assets/ui/cards.css">
+<link rel="stylesheet" href="../assets/motion/motion.css">
+<link rel="stylesheet" href="../assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="../assets/layout/layout.css">
+<link rel="stylesheet" href="../assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #e8e8e3; --p-surface: #dcdcd6; --p-ink: #181715; --p-muted: #5c5b56;
+  --p-accent: #bfb21a; --p-accent-ink: #181715; --p-action: #181715; --p-action-ink: #e8e8e3;
+  --p-inv-bg: #181715; --p-inv-surface: #242321; --p-inv-ink: #e8e8e3; --p-inv-muted: #91908d;
+  --p-inv-accent: #bfb21a; --p-inv-accent-ink: #181715; --p-inv-action: #bfb21a; --p-inv-action-ink: #181715;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-text: "Libre Franklin", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="../assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="../assets/moments/moments.js">
+<link rel="modulepreload" href="../assets/moments/lib.js">
+<link rel="modulepreload" href="../assets/moments/word-highlight/moment.js">
+<style>
+  /* booking-form: the form on the surface ground, 48px in (sections-library.md, booking-form) */
+  .form-panel { background: var(--p-surface); padding: 48px; border-radius: var(--r-lg); }
+  @media (max-width: 639px) { .form-panel { padding: 24px; } }
+
+
+  /* symptom checker (page CSS: the picker, the house drawing, the answer) */
+  .picks { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; align-content: start; }
+  .picks legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .pick__group { font: 500 var(--t-small)/1.4 var(--font-text); color: var(--muted); margin: var(--s-4) 0 var(--s-1); }
+  .pick__group:first-of-type { margin-top: 0; }
+  .pick { display: flex; gap: var(--s-3); align-items: center; min-height: 36px; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .pick input { accent-color: var(--p-ink); width: 18px; height: 18px; margin: 0; flex: none; cursor: pointer; }
+  .pick:has(input:checked) span { text-decoration: underline; text-decoration-color: var(--p-accent); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .pick:hover span { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 6px; }
+  .pick:has(input:focus-visible) { outline: 2px solid var(--p-ink); outline-offset: 2px; }
+  .answer { background: var(--p-bg); border-radius: var(--r-lg); padding: var(--s-7); }
+  .res { display: none; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: var(--s-6); }
+  .helper:has(#s-cold-air:checked) #r-cold-air,
+  .helper:has(#s-no-start:checked) #r-no-start,
+  .helper:has(#s-cycling:checked) #r-cycling,
+  .helper:has(#s-gas:checked) #r-gas,
+  .helper:has(#s-co:checked) #r-co,
+  .helper:has(#s-warm-air:checked) #r-warm-air,
+  .helper:has(#s-hum:checked) #r-hum,
+  .helper:has(#s-ice:checked) #r-ice,
+  .helper:has(#s-water:checked) #r-water,
+  .helper:has(#s-rooms:checked) #r-rooms,
+  .helper:has(#s-noise:checked) #r-noise,
+  .helper:has(#s-bill:checked) #r-bill { display: grid; }
+  .res h3 { margin: var(--s-3) 0 var(--s-5); max-width: 28ch; font: 500 var(--t-lead)/1.4 var(--font-text); letter-spacing: 0; }
+  .res h4 { font: 500 var(--t-small)/1.4 var(--font-text); color: var(--muted); margin: 0 0 var(--s-2); }
+  .res ol { margin: 0 0 var(--s-5); padding-left: 1.2em; display: grid; gap: var(--s-2); }
+  .res { scroll-margin-top: 72px; }
+  .res__side { display: flex; flex-direction: column; align-items: flex-start; }
+  .res__side .house { margin-bottom: var(--s-5); }
+  .res__side .btn { margin-top: var(--s-5); }
+  .res__price { font: var(--display-weight) var(--t-h3)/1.1 var(--font-display); letter-spacing: var(--display-tracking); margin: 0; }
+  .res__note { color: var(--p-ink); font-size: var(--t-small); margin-top: var(--s-1); }
+  .res__level { display: inline-flex; align-items: center; min-height: 28px; padding: 2px 12px; border-radius: 999px; font: 500 var(--t-small)/1.3 var(--font-text); border: 1px solid var(--line-strong); }
+  .res__level[data-level="now"] { background: #a3261c; border-color: #a3261c; color: #fff; }
+  .res__level[data-level="today"], .res__level[data-level="off"] { background: var(--p-ink); border-color: var(--p-ink); color: var(--p-bg); }
+  .res__level[data-level="week"] { background: var(--p-accent); border-color: var(--p-accent); color: var(--p-accent-ink); }
+  .house { width: 100%; height: auto; display: block; }
+  .house__shell path { fill: none; stroke: var(--line-strong); stroke-width: 1.5; }
+  .house__fill { fill: var(--p-surface); }
+  .house__base { fill: #cfcfc8; }
+  .part { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+  .part text { fill: var(--muted); stroke: none; font: 400 11px var(--font-text); }
+  .part .vent { stroke-width: 3; }
+  .res[data-parts~="ducts"] .p-ducts,.res[data-parts~="thermostat"] .p-thermostat,.res[data-parts~="furnace"] .p-furnace,.res[data-parts~="filter"] .p-filter,.res[data-parts~="drain"] .p-drain,.res[data-parts~="lines"] .p-lines,.res[data-parts~="condenser"] .p-condenser { stroke: var(--p-ink); stroke-width: 2.5; }
+  .res[data-parts~="thermostat"] .p-thermostat rect,.res[data-parts~="furnace"] .p-furnace rect,.res[data-parts~="filter"] .p-filter rect,.res[data-parts~="condenser"] .p-condenser rect { fill: var(--p-accent); }
+  .res[data-parts~="ducts"] .p-ducts text,.res[data-parts~="thermostat"] .p-thermostat text,.res[data-parts~="furnace"] .p-furnace text,.res[data-parts~="filter"] .p-filter text,.res[data-parts~="drain"] .p-drain text,.res[data-parts~="lines"] .p-lines text,.res[data-parts~="condenser"] .p-condenser text { fill: var(--p-ink); font-weight: 600; }
+  /* the statement's last words: brass text fails contrast on the paper ground, so they stay ink and take a brass underline */
+  #price-first .mo-wh strong .mo-w.is-on, #price-first .mo-wh strong .mo-w { color: var(--p-ink); text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: .1em; text-underline-offset: .14em; transition: text-decoration-color .4s; }
+  #price-first .mo-wh strong .mo-w.is-on { text-decoration-color: var(--p-accent); }
+  @media (prefers-reduced-motion: reduce) { #price-first .mo-wh strong .mo-w { text-decoration-color: var(--p-accent); transition: none; } }
+  .next { list-style: none; margin: var(--s-4) 0 0; padding: 0; display: grid; border-top: 1px solid var(--line); }
+  .next li { display: flex; gap: var(--s-4); align-items: baseline; padding-block: var(--s-4); border-bottom: 1px solid var(--line); }
+  .next span { font: var(--display-weight) var(--t-h3)/1 var(--font-display); color: var(--p-ink); min-width: 1.2em; }
+  @media (min-width: 640px) and (max-width: 1023px) { #prices { --h: 2; } }
+  @media (max-width: 1023px) {
+    .helper > .picks, .helper > .answer { grid-column: 1 / -1; }
+  }
+  @media (max-width: 639px) {
+    .answer { padding: var(--s-4); }
+    .pick__group { margin-top: var(--s-3); }
+    #symptoms .section-head { margin-bottom: var(--s-5); }
+    .res h4 { margin-bottom: var(--s-1); }
+    .res__side .btn { margin-top: var(--s-4); }
+    .res ol { margin-bottom: var(--s-4); padding-left: 1.1em; }
+    .res h3 { margin: var(--s-2) 0 var(--s-4); }
+    .res { grid-template-columns: 1fr; gap: var(--s-5); }
+    .pick { min-height: 44px; }
+    .res__side { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 11fr); column-gap: var(--s-4); align-items: start; }
+    .res__side .house { grid-row: 1 / span 3; margin: 0; }
+    .res__side .btn { grid-column: 1 / -1; justify-self: stretch; }
+    .res ol { gap: var(--s-1); }
+    #questions .frame--photo { display: none; }
+  }
+</style>
+</head>
+<body>
+<!-- service · palette paper-grey-brass (newsprint grey and brass: the sheet-metal of ducts and the brass of gas and refrigerant fittings; the first dealt palette is the portfolio's other HVAC page) · type source-serif · hero split · nav-mega · footer-columns · close-photo · rhythm space · buttons arrow · mark wordmark · moment word-highlight · one still diagram: the house in section, in the symptom checker -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top">Ordway Heating & Air</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#symptoms">Repairs <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Repairs</p>
+              <a href="#symptoms">Symptom check<span>Likely causes and sample prices</span></a><a href="#prices">Prices<span>Repairs, tune-ups and replacements</span></a><a href="#price-first">How we price<span>The price in writing before work</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#prices">
+              <div class="panel"><img class="frame__img" src="../assets/img/photo-f181257091-crop-500.webp" width="500" height="375" alt="Refrigerant gauges connected to an outdoor AC unit" loading="lazy"></div>
+              <span class="t-card">AC repair</span>
+              <span class="t-small muted">Capacitors, leaks and fan motors</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#prices">Prices</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#book">Book a repair visit</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Repair visits Monday to Saturday</p>
+        <h1 id="hero-h">Furnace and AC repair in Omaha</h1>
+        <p class="hero__lead">Check what your system is doing and see the likely cause and what the fix usually costs before anyone comes out. A repair visit is <span data-assumed>$89</span>, and that comes off the repair.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#book">Book a repair visit</a><a class="btn btn--secondary" href="#symptoms">Check a symptom</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <picture data-phone-fill><source media="(max-width: 639px)" srcset="../assets/img/photo-f186686727-780x975.webp 780w" sizes="100vw"><img src="../assets/img/photo-f186686727-1256x1432.webp" width="1256" height="1432" alt="A hand pressing the buttons of a digital thermostat on a white wall" style="--ly-pos: 40% 50%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="stand-in"></picture>
+        <div class="ly-float">
+          <div class="ly-float__row"><span>Every brand</span><span data-assumed>Gas or electric</span></div>
+          <div class="ly-float__title">Furnaces, central air and heat pumps</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section ground-surface" id="symptoms" style="--h: 1; --hm: 2" aria-labelledby="symptoms-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="symptoms-h">Check a symptom before you call</h2><p>Pick what your furnace or AC is doing to see the likely cause, what to try and what it costs.</p></div>
+      <div class="grid grid--top helper">
+        <fieldset class="span-5 picks">
+          <legend class="sr-only">What is your furnace or AC doing?</legend>
+          <p class="pick__group" aria-hidden="true">Heating</p><label class="pick"><input type="radio" name="symptom" id="s-cold-air" value="cold-air" checked><span>Furnace runs but blows cold air</span></label><label class="pick"><input type="radio" name="symptom" id="s-no-start" value="no-start"><span>Furnace won't start at all</span></label><label class="pick"><input type="radio" name="symptom" id="s-cycling" value="cycling"><span>Furnace turns on and off every few minutes</span></label><label class="pick"><input type="radio" name="symptom" id="s-gas" value="gas"><span>I smell gas</span></label><label class="pick"><input type="radio" name="symptom" id="s-co" value="co"><span>The carbon monoxide alarm is going off</span></label><p class="pick__group" aria-hidden="true">Cooling</p><label class="pick"><input type="radio" name="symptom" id="s-warm-air" value="warm-air"><span>AC runs but the house won't cool below 75°F</span></label><label class="pick"><input type="radio" name="symptom" id="s-hum" value="hum"><span>Outdoor unit hums but the fan won't spin</span></label><label class="pick"><input type="radio" name="symptom" id="s-ice" value="ice"><span>Ice on the copper line or indoor coil</span></label><label class="pick"><input type="radio" name="symptom" id="s-water" value="water"><span>Water on the floor by the furnace</span></label><p class="pick__group" aria-hidden="true">Either season</p><label class="pick"><input type="radio" name="symptom" id="s-rooms" value="rooms"><span>Some rooms are much hotter or colder</span></label><label class="pick"><input type="radio" name="symptom" id="s-noise" value="noise"><span>A bang, screech or rattle</span></label><label class="pick"><input type="radio" name="symptom" id="s-bill" value="bill"><span>The energy bill jumped and nothing seems wrong</span></label>
+        </fieldset>
+        <div class="span-6 start-7 answer" aria-live="polite">
+          <article class="res" id="r-cold-air" data-parts="furnace filter">
+            <div class="res__main">
+              <p class="res__level" data-level="today">Book today</p>
+              <h3>Furnace runs but blows cold air</h3>
+              <h4>Likely causes, most common first</h4><ol><li>Clogged filter: the furnace overheats and shuts its burners off while the fan keeps running.</li><li>Dirty flame sensor: the burners light, then go out after a few seconds.</li><li>Worn ignitor: the burners never light at all.</li></ol>
+              <h4>Try this first</h4><p>Swap the filter if it is grey or you can't see light through it. If the air is still cold 15 minutes later, book a visit.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the furnace and the filter">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$150 to $450</p><p class="res__note">Cleaning a flame sensor at the low end, a new ignitor at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Furnace runs but blows cold air">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-no-start" data-parts="thermostat furnace">
+            <div class="res__main">
+              <p class="res__level" data-level="self">Check this yourself first</p>
+              <h3>Furnace won't start at all</h3>
+              <h4>Likely causes, most common first</h4><ol><li>Thermostat set to Cool or Off, or its batteries are flat.</li><li>The furnace switch is off. It looks like a light switch, on or near the furnace.</li><li>A tripped breaker, or a blown fuse on the furnace's control board.</li></ol>
+              <h4>Try this first</h4><p>Set the thermostat to Heat, 5 degrees above the room. Then check the furnace switch and the breaker marked Furnace.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the thermostat and the furnace">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$0 to $600</p><p class="res__note">Nothing if it was the switch; a new control board at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Furnace won&#x27;t start at all">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-cycling" data-parts="filter thermostat furnace">
+            <div class="res__main">
+              <p class="res__level" data-level="week">Book this week</p>
+              <h3>Furnace turns on and off every few minutes</h3>
+              <h4>Likely causes, most common first</h4><ol><li>Clogged filter.</li><li>Dirty flame sensor.</li><li>The thermostat sits in a draft or beside a supply vent.</li><li>A furnace too big for the house, which heats it in short bursts.</li></ol>
+              <h4>Try this first</h4><p>Change the filter, and check that nothing blows warm air straight at the thermostat.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the filter, the thermostat and the furnace">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$89 to $350</p><p class="res__note">Often found and fixed on the first visit.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Furnace turns on and off every few minutes">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-gas" data-parts="furnace">
+            <div class="res__main">
+              <p class="res__level" data-level="now">Leave the house now</p>
+              <h3>I smell gas</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A leak at the furnace, the water heater, the stove or a gas line.</li></ol>
+              <h4>Try this first</h4><p>Get everyone out and leave the door open. Don't flip switches or light anything. Call your gas company from outside, then call us once they've made it safe.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the furnace">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Price</h4><p class="res__note">Your gas company deals with the leak first, at no charge.</p>
+              
+            </div>
+          </article><article class="res" id="r-co" data-parts="furnace">
+            <div class="res__main">
+              <p class="res__level" data-level="now">Leave the house now</p>
+              <h3>The carbon monoxide alarm is going off</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A cracked heat exchanger inside the furnace.</li><li>A blocked flue or chimney.</li><li>Any gas appliance burning badly.</li></ol>
+              <h4>Try this first</h4><p>Get everyone out and call 911 from outside. Don't go back in until the fire department says it's safe; we inspect the furnace after that.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the furnace">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$129</p><p class="res__note">A combustion and heat exchanger inspection.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="The carbon monoxide alarm is going off">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-warm-air" data-parts="filter condenser lines">
+            <div class="res__main">
+              <p class="res__level" data-level="week">Book this week</p>
+              <h3>AC runs but the house won't cool below 75°F</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A dirty filter, or a dirty coil on the outdoor unit.</li><li>Low refrigerant from a leak.</li><li>A failing capacitor that slows the outdoor fan.</li><li>On a 100°F afternoon most systems only hold about 20 degrees below outdoors.</li></ol>
+              <h4>Try this first</h4><p>With the power to the outdoor unit off, hose its coil from the inside out, and change the filter.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the filter, the outdoor unit and the refrigerant lines">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$150 to $1,500</p><p class="res__note">A capacitor at the low end; finding and fixing a leak at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="AC runs but the house won&#x27;t cool below 75°F">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-hum" data-parts="condenser">
+            <div class="res__main">
+              <p class="res__level" data-level="off">Turn it off, book today</p>
+              <h3>Outdoor unit hums but the fan won't spin</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A failed capacitor, the most common AC repair.</li><li>A stuck contactor.</li><li>A worn fan motor.</li></ol>
+              <h4>Try this first</h4><p>Turn the AC off at the thermostat so the compressor doesn't overheat, then book a visit.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the outdoor unit">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$180 to $550</p><p class="res__note">A capacitor at the low end, a fan motor at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Outdoor unit hums but the fan won&#x27;t spin">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-ice" data-parts="lines filter">
+            <div class="res__main">
+              <p class="res__level" data-level="off">Turn it off, book today</p>
+              <h3>Ice on the copper line or indoor coil</h3>
+              <h4>Likely causes, most common first</h4><ol><li>Not enough air: a clogged filter or closed vents.</li><li>Low refrigerant.</li><li>A blower running too slowly.</li></ol>
+              <h4>Try this first</h4><p>Set the thermostat to Off and the fan to On for 2 to 3 hours to thaw it. Running it iced can ruin the compressor.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the refrigerant lines and the filter">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$89 to $1,500</p><p class="res__note">Airflow fixes at the low end, a refrigerant leak at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Ice on the copper line or indoor coil">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-water" data-parts="drain">
+            <div class="res__main">
+              <p class="res__level" data-level="week">Book this week</p>
+              <h3>Water on the floor by the furnace</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A clogged condensate drain line.</li><li>A failed condensate pump.</li><li>A cracked drain pan.</li></ol>
+              <h4>Try this first</h4><p>Turn the AC off and look for a small pump with a tube beside the furnace. If its tank is full and it isn't running, that's the fault.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the condensate drain">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$120 to $350</p><p class="res__note">Clearing the drain at the low end, a new pump at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Water on the floor by the furnace">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-rooms" data-parts="ducts">
+            <div class="res__main">
+              <p class="res__level" data-level="week">Book this week</p>
+              <h3>Some rooms are much hotter or colder</h3>
+              <h4>Likely causes, most common first</h4><ol><li>Closed or blocked vents.</li><li>Leaky or disconnected ducts, often in the basement.</li><li>Duct dampers set for the wrong season.</li></ol>
+              <h4>Try this first</h4><p>Open every vent and check none are under furniture or rugs. Then look along the basement ducts for joints that have come apart.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the ducts">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$89 to $2,000</p><p class="res__note">Finding it on a visit at the low end; sealing the ducts at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="Some rooms are much hotter or colder">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-noise" data-parts="furnace condenser">
+            <div class="res__main">
+              <p class="res__level" data-level="today">Book today</p>
+              <h3>A bang, screech or rattle</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A bang as the burners light: dirty burners delaying ignition.</li><li>A screech: worn bearings in the blower motor.</li><li>A rattle: a loose panel, or debris in the outdoor fan.</li></ol>
+              <h4>Try this first</h4><p>If it bangs when the burners light, turn the furnace off and book a visit.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the furnace and the outdoor unit">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$150 to $700</p><p class="res__note">Cleaning the burners at the low end, a blower motor at the top.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="A bang, screech or rattle">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article><article class="res" id="r-bill" data-parts="filter ducts">
+            <div class="res__main">
+              <p class="res__level" data-level="week">Book this week</p>
+              <h3>The energy bill jumped and nothing seems wrong</h3>
+              <h4>Likely causes, most common first</h4><ol><li>A clogged filter.</li><li>Leaky ducts.</li><li>Low refrigerant, so the AC runs longer.</li><li>A system near the end of its life.</li></ol>
+              <h4>Try this first</h4><p>Change the filter, and compare the bill with the same month last year.</p>
+            </div>
+            <div class="res__side">
+              <svg class="house" viewBox="0 0 360 254" role="img" aria-label="Where to look: the filter and the ducts">
+  <path class="house__fill" d="M46 84 140 30 234 84V170H46Z"/><path class="house__base" d="M46 170H234V236H46Z"/>
+  <g class="house__shell">
+    <path d="M30 92 140 28 250 92"/><path d="M46 84V170H234V84"/><path d="M46 132H234"/>
+    <path d="M10 170H350"/><path d="M46 170V236H234V170"/>
+  </g>
+  <g class="part p-ducts"><path d="M88 186V150H200M120 150V140M170 150V140M88 150V110H200M150 110V100"/><path class="vent" d="M112 138h16M162 138h16M142 98h16"/><text x="206" y="153">Ducts</text></g>
+  <g class="part p-thermostat"><rect x="196" y="104" width="12" height="16" rx="2"/><text x="160" y="80">Thermostat</text><path class="lead" d="M196 82h6v20"/></g>
+  <g class="part p-furnace"><rect x="70" y="186" width="36" height="46" rx="2"/><path d="M78 222h20M78 216h20"/><text x="60" y="250">Furnace</text></g>
+  <g class="part p-filter"><rect x="106" y="198" width="6" height="30"/><text x="118" y="212">Filter</text></g>
+  <g class="part p-drain"><path d="M88 232v0M100 232c0 3 6 4 20 4h40"/><circle cx="164" cy="234" r="3"/><text x="170" y="226">Drain</text></g>
+  <g class="part p-lines"><path d="M106 192H220V178H272V166"/><text x="236" y="194">Lines</text></g>
+  <g class="part p-condenser"><rect x="262" y="130" width="64" height="40" rx="3"/><circle cx="294" cy="150" r="13"/><path d="M294 138v24M282 150h24"/><text x="262" y="122">Outdoor unit</text></g>
+</svg>
+              <h4>Usual price</h4><p class="res__price" data-assumed>$129</p><p class="res__note">A tune-up, where we measure how the system is running.</p>
+              <a class="btn btn--primary" href="#book" data-symptom="The energy bill jumped and nothing seems wrong">Book a visit for this<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="prices" style="--hm: 2" aria-labelledby="prices-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-5">
+          <div class="section-head"><h2 id="prices-h">Repair and replacement prices</h2><p>Sample prices for a house in Omaha. You get the full price in writing before any work starts.</p></div>
+          <ul class="rows">
+            <li><span class="rows__name">Repair visit</span><p>Finding the fault and pricing the fix; taken off the repair.</p><span class="rows__value" data-assumed>$89</span></li>
+            <li><span class="rows__name">Furnace or AC tune-up</span><p>Cleaned, tested and measured, with a written report.</p><span class="rows__value" data-assumed>$129</span></li>
+            <li><span class="rows__name">Capacitor replacement</span><p>The part that starts the outdoor fan and compressor.</p><span class="rows__value" data-assumed>from $180</span></li>
+            <li><span class="rows__name">Furnace replacement</span><p>A 96% efficient gas furnace, fitted in one day.</p><span class="rows__value" data-assumed>from $5,400</span></li>
+            <li><span class="rows__name">Central AC replacement</span><p>A new outdoor unit and indoor coil, sized to the house.</p><span class="rows__value" data-assumed>from $6,200</span></li>
+          </ul>
+          <a class="link" href="#book">Book a repair visit</a>
+        </div>
+        <div class="frame frame--photo span-6 start-7" style="--ratio: 112%">
+          <img class="frame__img" src="../assets/img/photo-f181257091-tall-1256.webp" srcset="../assets/img/photo-f181257091-tall-640.webp 640w, ../assets/img/photo-f181257091-tall-1256.webp 1256w" sizes="(max-width: 1023px) 100vw, 628px" width="1256" height="1406" alt="Gloved hands connecting a refrigerant gauge set to an outdoor AC unit" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="price-first" data-moment="word-highlight" aria-label="How we price a repair">
+    <div class="wrap">
+      <p class="t-label">How we price a repair</p>
+      <p class="mo-wh__text">The technician finds the fault, shows it to you and writes the price down before picking up a tool. If you say no, you pay for the visit and <strong>nothing else</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="questions-h">Questions before a repair</h2>
+          <p class="muted">Anything else, ask when you book.</p>
+          <a class="link" href="#book">Ask about a repair</a>
+          <div class="frame frame--photo" style="--ratio: 75%">
+            <img class="frame__img" src="../assets/img/photo-f174774711-960.webp" srcset="../assets/img/photo-f174774711-500.webp 500w, ../assets/img/photo-f174774711-960.webp 960w, ../assets/img/photo-f174774711.webp 1280w" sizes="(max-width: 1023px) 100vw, 520px" width="1280" height="852" alt="A row of pressure gauges on brass fittings with yellow shut-off valves" loading="lazy" decoding="async" data-source="stand-in" data-subject="stand-in">
+          </div>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Should I repair or replace an old furnace?</h3><p>If the repair costs less than about a third of a new furnace and the heat exchanger is sound, repair it. We tell you which side of that line you're on.</p></div>
+          <div class="faq__item"><h3>Do you repair every furnace and AC brand?</h3><p>Yes: gas furnaces, central air and heat pumps from any maker.</p></div>
+          <div class="faq__item"><h3>How soon can a technician come?</h3><p>Most visits booked before noon happen the <span data-assumed>same day</span>, Monday to Saturday.</p></div>
+          <div class="faq__item"><h3>How often should I change the furnace filter?</h3><p>Every one to three months for a 1-inch filter, every six to twelve months for a 4-inch one.</p></div>
+          <div class="faq__item"><h3>Is the $89 extra if you do the repair?</h3><p>No. It comes off the repair bill.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" aria-labelledby="book-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <h2 id="book-h">Book a repair visit</h2>
+          <p class="t-lead">Tell us what the system is doing and we'll call back with a time.</p>
+          <p>Rather talk? Call (402) 555-0119, Monday to Saturday, <span data-assumed>7am to 7pm</span>.</p>
+          <ol class="next"><li><span>1</span>We call back to set a time.</li><li><span>2</span>The technician finds the fault and writes the price down for you.</li><li><span>3</span>You decide. Say no and you pay the $89 visit, nothing more.</li></ol>
+        </div>
+        <div class="form-panel span-6 start-7">
+          <form class="form" action="#book" method="post" enctype="text/plain" data-endpoint="" data-sent="This is a sample page, so nothing was sent." novalidate>
+            <div class="field"><label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>Enter your name.</p></div>
+            <div class="field"><label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="f-phone-err">
+              <p class="field__error" id="f-phone-err" hidden>Enter a phone number we can call.</p></div>
+            <div class="field field--full"><label for="f-street">Street and neighbourhood</label>
+              <input id="f-street" name="street" type="text" autocomplete="street-address" aria-describedby="f-street-err">
+              <p class="field__error" id="f-street-err" hidden></p></div>
+            <div class="field field--full"><label for="f-issue">What is the system doing?</label>
+              <textarea id="f-issue" name="issue" rows="3" required aria-describedby="f-issue-err"></textarea>
+              <p class="field__error" id="f-issue-err" hidden>Tell us what the furnace or AC is doing.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Book a repair visit</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="t-small muted">We call back within two hours during opening times.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">No heat, no cooling? Book a visit</h2><p class="t-lead">Most visits booked before noon happen the same day.</p></div>
+        <a class="btn btn--primary" href="#book">Book a repair visit<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="../assets/img/photo-f56892310-1440.webp" srcset="../assets/img/photo-f56892310-960.webp 960w, ../assets/img/photo-f56892310-1440.webp 1440w" sizes="(max-width: 639px) 600px, (max-width: 1023px) 100vw, 1280px" width="1440" height="1028" alt="A technician in safety glasses testing an AC unit with a digital meter" loading="lazy" data-source="stand-in" data-subject="stand-in"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-5">
+          <a class="footer__mark" href="#top">Ordway Heating & Air</a>
+          <p class="footer__lede">Furnace and AC repair for houses across Omaha, from Benson to Millard.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h3>Repairs</h3><ul><li><a href="#symptoms">Symptom check</a></li><li><a href="#prices">Prices</a></li><li><a href="#questions">Questions</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Contact</h3><ul><li><a href="#book">Book a repair visit</a></li><li><a href="tel:+14025550119">Call (402) 555-0119</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Ordway Heating & Air. Sample page by The Renatus Studio; Ordway Heating & Air is a fictional business.</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="#book">Book a repair visit</a>
+</nav>
+<script type="module" src="../assets/system.js"></script>
+<script type="module" src="../assets/motion/motion.js"></script>
+<script type="module" src="../assets/layout/layout.js"></script>
+<script>
+var tapped = false;
+document.addEventListener("pointerdown", function (e) { tapped = !!(e.target.closest && e.target.closest(".pick")); });
+document.addEventListener("change", function (e) {
+  if (!e.target.matches || !e.target.matches('input[name="symptom"]') || !tapped) return;
+  tapped = false;
+  if (!window.matchMedia("(max-width: 1023px)").matches) return;
+  var r = document.getElementById("r-" + e.target.value);
+  if (!r) return;
+  var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  r.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
+});
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("[data-symptom]");
+  if (!a) return;
+  var t = document.getElementById("f-issue");
+  if (t && !t.value.trim()) t.value = a.getAttribute("data-symptom") + ". ";
+});
+</script>
+<script>document.addEventListener("submit",function(e){var f=e.target;if(!f.matches||!f.matches("form.form")||e.defaultPrevented)return;e.preventDefault();var s=f.querySelector("[data-form-status]");if(s)s.textContent="This is a sample page, so nothing was sent.";});</script>
+</body>
+</html>
